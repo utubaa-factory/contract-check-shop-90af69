@@ -1,0 +1,12 @@
+{
+  "version": "2",
+  "windowDays": 30,
+  "lateUntilDay": 60,
+  "defectDays": 365,
+  "labelFeeCents": 800,
+  "incompletePct": 15,
+  "creditBonusPct": 0,
+  "approvalAboveCents": 25000,
+  "refundAnnounceChannel": "#approvals",
+  "approvalChannel": "approvals"
+}
